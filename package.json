@@ -1,0 +1,32 @@
+{
+  "name": "edgenet-playground",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "test:live": "tsx scripts/live-integration.ts"
+  },
+  "dependencies": {
+    "@noble/curves": "^2.5.0",
+    "@noble/hashes": "^2.5.0",
+    "@noble/post-quantum": "^0.8.0",
+    "next": "16.5.3",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@solana/web3.js": "^3.2.1",
+    "@tailwindcss/turbopack": "4.3.3",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^10",
+    "eslint-config-next": "16.5.3",
+    "tailwindcss": "4.3.3",
+    "tsx": "^4.23.16",
+    "typescript": "^5"
+  }
+}
