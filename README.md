@@ -1,5 +1,13 @@
 # EDGENET PQ
 
+<p align="center">
+  <a href="https://edgenet-playground.vercel.app">
+    <img src="docs/demo.gif" alt="EDGENET PQ: faucet, sign and send an ML-DSA-44 transaction on Solana Edgenet" width="960">
+  </a>
+</p>
+
+**Live:** [edgenet-playground.vercel.app](https://edgenet-playground.vercel.app) · **Decode:** [edgenet-playground.vercel.app/decode](https://edgenet-playground.vercel.app/decode) · **Sibling project:** [ONE-TX arcade](https://github.com/hzpwe/one-tx-arcade) ([live](https://one-tx-arcade.vercel.app))
+
 Solana post-quantum developer playground for Edgenet. It derives an ML-DSA-44 typed signer (SIMD-0759), builds an 8 KB Transaction V2 packet (SIMD-0385), and sends it to `https://edgenet.solana.com`.
 
 ## Run
@@ -26,3 +34,7 @@ The live script checks key derivation against `@solana/web3.js`, decodes two con
 | Memo program | Memo v1 `Memo1UhkJRfHyvLMcVucJwxXeuD728EqVDDwQDxFMNo` |
 | Typed signature | `0x01` ‖ bump ‖ 1,312-byte public key ‖ 2,420-byte signature |
 | Transaction id | `BLAKE3("solana-tx-message-v1" ‖ message)` as 64 hex characters |
+
+## See also
+
+- [ONE-TX](https://github.com/hzpwe/one-tx-arcade): playable 4 KB arcade games stored in a single 8 KB post-quantum transaction on Solana Edgenet. [Live](https://one-tx-arcade.vercel.app).
